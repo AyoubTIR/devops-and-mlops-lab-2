@@ -16,4 +16,4 @@ def test_delete_at_invalid_index():
 def test_delete_at_first_index():
     items = ["a", "b", "c"]
     result = delete_at_index(items, 0)
-    assert result == ["WRONG"]
+    assert result == ["b", "c"]
